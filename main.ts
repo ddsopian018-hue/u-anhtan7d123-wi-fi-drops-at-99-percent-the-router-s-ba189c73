@@ -1,11 +1,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-/* Hinge: revenge symmetry, not the stock microwave/bill/sorry defaults.
-   The universal 10-second unplug ritual returns as the router's own
-   10 seconds, taken at exactly 99%, so the sting lands in the last words. */
+/* Hinge (v2, changed): the router peeked at the download and judged it.
+   Stacked incriminating specifics (size, folder name, VPN, hour) build
+   one picturable scene; the accomplice/evidence frame lands the sting
+   in the last words. No revenge symmetry, no microwave/bill/sorry defaults. */
 const line =
-  "You unplugged me for 10 seconds to 'fix' me, so at 99% I'm taking my 10 seconds back.";
+  "At 99% I peeked: 38.4 GB, folder named 'homework', VPN on, 3:47 a.m. I'm not your accomplice — the last 1% is evidence now.";
 
 if (line.length > 180 || line.includes("\n")) {
   throw new Error("entry must be one line of at most 180 characters");
